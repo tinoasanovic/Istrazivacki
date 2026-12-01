@@ -8,5 +8,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# macOS
-.DS_Store
+# dashboard (local, regenerable, private)
+venv/
+*.db
+.env
+*.log
+*_backup.py
